@@ -3,538 +3,400 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>N3 Montage — PC sur mesure, montés avec passion</title>
-  <meta name="description" content="N3 Montage : montage de PC gaming, streaming et workstation sur mesure. Conseil, assemblage, câble management, tests de stabilité et garantie." />
-  <meta name="theme-color" content="#07080d" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307080d'/%3E%3Cpath d='M14 46V18h6l14 18V18h6v28h-6L20 28v18z' fill='%2300e5ff'/%3E%3Cpath d='M44 22h8v4h-8zm0 9h8v4h-8zm0 9h8v4h-8z' fill='%238b5cf6'/%3E%3C/svg%3E" />
+  <title>N3 Montage | PC sur mesure assemblés avec exigence</title>
+  <meta name="description" content="N3 Montage conçoit, assemble et teste des PC sur mesure pour le jeu, le streaming et la création. Devis gratuit sous 24 h, garantie 2 ans." />
+  <meta name="theme-color" content="#0a0b0e" />
+  <meta property="og:title" content="N3 Montage | PC sur mesure assemblés avec exigence" />
+  <meta property="og:description" content="N3 Montage conçoit, assemble et teste des PC sur mesure pour le jeu, le streaming et la création. Devis gratuit sous 24 h, garantie 2 ans." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6bff'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='26' fill='white'%3EN3%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <!-- Écran de chargement -->
-  <div class="loader" id="loader" aria-hidden="true">
-    <div class="loader__logo">N3<span>.</span></div>
-    <div class="loader__bar"><span></span></div>
-  </div>
+  <a href="#contenu" class="skip-link">Aller au contenu</a>
 
-  <div class="scroll-progress" id="scrollProgress"></div>
-  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
-
-  <!-- Navigation -->
-  <header class="nav" id="nav">
-    <div class="container nav__inner">
-      <a href="#accueil" class="logo" aria-label="N3 Montage, accueil">
-        <span class="logo__mark">N3</span>
-        <span class="logo__text">Montage</span>
-      </a>
-      <nav class="nav__links" id="navLinks" aria-label="Navigation principale">
-        <a href="#services">Services</a>
-        <a href="#configs">Configurations</a>
-        <a href="#configurateur">Configurateur</a>
-        <a href="#process">Méthode</a>
-        <a href="#avis">Avis</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact" class="btn btn--sm btn--primary nav__cta">Devis gratuit</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="N3 Montage, retour à l'accueil"><span class="logo__mark">N3</span><span class="logo__text">N3 Montage<small>PC sur mesure</small></span></a>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="index.html" class="nav__link" aria-current="page">Accueil</a>
+        <a href="services.html" class="nav__link">Services</a>
+        <a href="configurations.html" class="nav__link">Configurations</a>
+        <a href="a-propos.html" class="nav__link">À propos</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+        <a href="contact.html" class="btn btn--primary btn--sm">Demander un devis</a>
       </nav>
-      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+      <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <main>
-    <!-- HERO -->
-    <section class="hero" id="accueil">
-      <canvas class="hero__canvas" id="particles" aria-hidden="true"></canvas>
-      <div class="hero__grid" aria-hidden="true"></div>
+  <main id="contenu">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
       <div class="container hero__inner">
         <div class="hero__content">
-          <p class="eyebrow reveal"><span class="dot"></span> Montage de PC sur mesure</p>
-          <h1 class="hero__title reveal">
-            Des PC puissants,<br />
-            pensés pour les <span class="typed" id="typed">gamers</span><span class="caret">|</span>
+          <p class="label fade-up">Assembleur de PC sur mesure</p>
+          <h1>
+            <span class="line-mask"><span style="--i:0">Des PC sur mesure,</span></span>
+            <span class="line-mask"><span style="--i:1">assemblés <em>avec exigence.</em></span></span>
           </h1>
-          <p class="hero__lead reveal">
-            On sélectionne, assemble et optimise votre machine pièce par pièce.
-            Câble management soigné, tests de stabilité poussés et suivi après-vente :
-            vous n'avez plus qu'à appuyer sur le bouton.
-          </p>
-          <div class="hero__actions reveal">
-            <a href="#configurateur" class="btn btn--primary magnetic">
-              Configurer mon PC
-              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <a href="#configs" class="btn btn--ghost magnetic">Voir les configurations</a>
+          <p class="hero__lead fade-up" style="--i:1">Nous concevons, montons et testons votre ordinateur pièce par pièce, selon vos usages et votre budget. Une machine fiable, silencieuse et prête à l'emploi dès la livraison.</p>
+          <div class="hero__actions fade-up" style="--i:2">
+            <a href="configurations.html#configurateur" class="btn btn--primary">Configurer mon PC <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="services.html" class="btn btn--outline-dark">Découvrir nos services</a>
           </div>
-          <ul class="hero__stats reveal">
-            <li><strong data-count="350" data-suffix="+">0</strong><span>PC montés</span></li>
-            <li><strong data-count="98" data-suffix="%">0</strong><span>clients satisfaits</span></li>
-            <li><strong data-count="48" data-suffix="h">0</strong><span>tests de stabilité</span></li>
+          <ul class="hero__trust fade-up" style="--i:3">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-4.8"/></svg> Garantie 2 ans pièces et main-d'œuvre</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-4.8"/></svg> 48 h de tests de stabilité avant livraison</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-4.8"/></svg> Devis gratuit et sans engagement sous 24 h</li>
           </ul>
         </div>
 
-        <!-- Illustration PC animée -->
-        <div class="hero__visual reveal" id="heroVisual">
-          <div class="pc-glow"></div>
-          <svg class="pc" viewBox="0 0 360 460" role="img" aria-label="Illustration d'un PC gaming avec ventilateurs RGB">
+        <div class="hero__visual fade-up" style="--i:2">
+          <svg class="pc" viewBox="0 0 400 520" role="img" aria-label="Illustration d'un PC monté par N3 Montage, avec ventilateurs et éclairage">
             <defs>
-              <linearGradient id="rgb" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#00e5ff" />
-                <stop offset="50%" stop-color="#8b5cf6" />
-                <stop offset="100%" stop-color="#ff2d95" />
+              <linearGradient id="caseGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#22262f" />
+                <stop offset="1" stop-color="#0d0f13" />
               </linearGradient>
-              <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#ffffff" stop-opacity=".10" />
-                <stop offset="45%" stop-color="#ffffff" stop-opacity=".02" />
-                <stop offset="100%" stop-color="#ffffff" stop-opacity=".07" />
+              <radialGradient id="ambient" cx="0.75" cy="0.3" r="0.8">
+                <stop offset="0" stop-color="#2f6bff" stop-opacity=".35" />
+                <stop offset="1" stop-color="#2f6bff" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="glassGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fff" stop-opacity=".08" />
+                <stop offset=".5" stop-color="#fff" stop-opacity=".01" />
+                <stop offset="1" stop-color="#fff" stop-opacity=".05" />
               </linearGradient>
+              <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="3" result="b" />
+                <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+              </filter>
+              <pattern id="perf" width="8" height="8" patternUnits="userSpaceOnUse">
+                <circle cx="4" cy="4" r="1.4" fill="#050608" />
+              </pattern>
               <symbol id="fan" viewBox="-50 -50 100 100">
-                <circle r="46" fill="#0b0d14" stroke="url(#rgb)" stroke-width="4" />
-                <circle r="40" fill="none" stroke="url(#rgb)" stroke-opacity=".35" stroke-width="1.5" />
+                <circle r="47" fill="#0b0d11" stroke="#1d2129" stroke-width="2" />
+                <circle r="43" fill="none" stroke="#7fa3ff" stroke-width="2.5" filter="url(#soft)" class="glow" />
                 <g class="fan__blades">
-                  <path d="M0-8C10-30 30-34 34-22 30-12 14-6 0-8Z" fill="#1b2030" />
-                  <path d="M0-8C10-30 30-34 34-22 30-12 14-6 0-8Z" fill="#1b2030" transform="rotate(51.4)" />
-                  <path d="M0-8C10-30 30-34 34-22 30-12 14-6 0-8Z" fill="#1b2030" transform="rotate(102.8)" />
-                  <path d="M0-8C10-30 30-34 34-22 30-12 14-6 0-8Z" fill="#1b2030" transform="rotate(154.2)" />
-                  <path d="M0-8C10-30 30-34 34-22 30-12 14-6 0-8Z" fill="#1b2030" transform="rotate(205.6)" />
-                  <path d="M0-8C10-30 30-34 34-22 30-12 14-6 0-8Z" fill="#1b2030" transform="rotate(257)" />
-                  <path d="M0-8C10-30 30-34 34-22 30-12 14-6 0-8Z" fill="#1b2030" transform="rotate(308.4)" />
+                  <path d="M0-7C9-28 27-33 32-22 30-12 15-5 0-7Z" fill="#2a2f39" />
+                  <path d="M0-7C9-28 27-33 32-22 30-12 15-5 0-7Z" fill="#2a2f39" transform="rotate(51.4)" />
+                  <path d="M0-7C9-28 27-33 32-22 30-12 15-5 0-7Z" fill="#2a2f39" transform="rotate(102.8)" />
+                  <path d="M0-7C9-28 27-33 32-22 30-12 15-5 0-7Z" fill="#2a2f39" transform="rotate(154.2)" />
+                  <path d="M0-7C9-28 27-33 32-22 30-12 15-5 0-7Z" fill="#2a2f39" transform="rotate(205.6)" />
+                  <path d="M0-7C9-28 27-33 32-22 30-12 15-5 0-7Z" fill="#2a2f39" transform="rotate(257)" />
+                  <path d="M0-7C9-28 27-33 32-22 30-12 15-5 0-7Z" fill="#2a2f39" transform="rotate(308.4)" />
                 </g>
-                <circle r="10" fill="#141824" stroke="url(#rgb)" stroke-width="2" />
+                <circle r="9" fill="#14171d" stroke="#2a2f39" />
               </symbol>
             </defs>
 
             <!-- Boîtier -->
-            <rect x="20" y="10" width="320" height="440" rx="18" fill="#0d1018" stroke="#23293a" stroke-width="2" />
-            <rect x="30" y="20" width="300" height="420" rx="12" fill="#080a10" />
-
-            <!-- Ventilateurs façade -->
-            <use href="#fan" class="fan fan--1" x="38" y="34" width="86" height="86" />
-            <use href="#fan" class="fan fan--2" x="38" y="130" width="86" height="86" />
-            <use href="#fan" class="fan fan--3" x="38" y="226" width="86" height="86" />
+            <rect x="20" y="10" width="360" height="500" rx="16" fill="url(#caseGrad)" />
+            <rect x="20.5" y="10.5" width="359" height="499" rx="15.5" fill="none" stroke="#2c313c" />
+            <rect x="34" y="24" width="332" height="472" rx="10" fill="#07080b" />
+            <rect x="34" y="24" width="332" height="472" rx="10" fill="url(#ambient)" class="glow" />
 
             <!-- Carte mère -->
-            <rect x="140" y="34" width="176" height="230" rx="6" fill="#10141f" stroke="#1f2638" />
-            <!-- Socket + ventirad AIO -->
-            <rect x="196" y="62" width="64" height="64" rx="8" fill="#151a28" stroke="url(#rgb)" stroke-width="2" class="pulse" />
-            <circle cx="228" cy="94" r="18" fill="none" stroke="url(#rgb)" stroke-width="2.5" class="ring" />
-            <text x="228" y="98" text-anchor="middle" fill="#8b93a7" font-family="Space Grotesk, sans-serif" font-size="10" font-weight="700">N3</text>
-            <!-- RAM -->
-            <g class="ram">
-              <rect x="276" y="52" width="8" height="90" rx="2" fill="#151a28" />
-              <rect x="288" y="52" width="8" height="90" rx="2" fill="#151a28" />
-              <rect x="276" y="52" width="8" height="10" rx="2" fill="url(#rgb)" />
-              <rect x="288" y="52" width="8" height="10" rx="2" fill="url(#rgb)" />
-            </g>
-            <!-- Slots / chipset -->
-            <rect x="156" y="150" width="30" height="30" rx="4" fill="#151a28" />
-            <rect x="156" y="190" width="146" height="5" rx="2" fill="#1d2333" />
-            <rect x="156" y="232" width="146" height="5" rx="2" fill="#1d2333" />
+            <rect x="52" y="42" width="204" height="300" rx="6" fill="#0f1217" stroke="#1b1f27" />
+            <path d="M64 60h40M64 68h28M220 300h24M220 308h16" stroke="#1d222b" stroke-width="2" />
+            <rect x="64" y="200" width="36" height="36" rx="4" fill="#14181f" />
+
+            <!-- Waterblock processeur -->
+            <rect x="104" y="84" width="72" height="72" rx="14" fill="#14171d" stroke="#262b35" />
+            <circle cx="140" cy="120" r="22" fill="#0b0d11" />
+            <circle cx="140" cy="120" r="22" fill="none" stroke="#7fa3ff" stroke-width="2.5" filter="url(#soft)" class="glow" />
+            <text x="140" y="125" text-anchor="middle" font-family="Inter Tight, Arial, sans-serif" font-size="13" font-weight="600" fill="#c9d6ff">N3</text>
+
+            <!-- Barrettes mémoire -->
+            <rect x="198" y="72" width="9" height="96" rx="2" fill="#191d24" />
+            <rect x="212" y="72" width="9" height="96" rx="2" fill="#191d24" />
+            <rect x="198" y="72" width="9" height="8" rx="2" fill="#dbe5ff" filter="url(#soft)" class="glow" />
+            <rect x="212" y="72" width="9" height="8" rx="2" fill="#dbe5ff" filter="url(#soft)" class="glow" />
+
+            <!-- Tuyaux vers le radiateur -->
+            <path d="M176 104 C230 100 240 70 280 66" fill="none" stroke="#161a21" stroke-width="7" stroke-linecap="round" />
+            <path d="M176 136 C236 136 244 160 280 158" fill="none" stroke="#161a21" stroke-width="7" stroke-linecap="round" />
 
             <!-- Carte graphique -->
-            <g class="gpu">
-              <rect x="140" y="200" width="186" height="56" rx="8" fill="#141824" stroke="#2a3146" />
-              <rect x="140" y="250" width="186" height="6" rx="3" fill="url(#rgb)" class="gpu__led" />
-              <use href="#fan" class="fan fan--gpu" x="156" y="204" width="44" height="44" />
-              <use href="#fan" class="fan fan--gpu" x="210" y="204" width="44" height="44" />
-              <use href="#fan" class="fan fan--gpu" x="264" y="204" width="44" height="44" />
-            </g>
+            <rect x="52" y="256" width="214" height="60" rx="6" fill="#15181e" stroke="#262b35" />
+            <rect x="52" y="256" width="214" height="14" rx="6" fill="#1b1f27" />
+            <rect x="70" y="306" width="140" height="3" rx="1.5" fill="#7fa3ff" filter="url(#soft)" class="glow" />
+            <text x="244" y="296" text-anchor="end" font-family="Inter Tight, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2" fill="#3a404c">GPU</text>
 
-            <!-- Alimentation (cache PSU) -->
-            <rect x="30" y="330" width="300" height="110" rx="0" fill="#0d1018" />
-            <rect x="30" y="330" width="300" height="3" fill="url(#rgb)" opacity=".6" />
-            <text x="180" y="392" text-anchor="middle" fill="#2c3448" font-family="Space Grotesk, sans-serif" font-size="30" font-weight="700" letter-spacing="6">N3</text>
+            <!-- Ventilateurs en façade -->
+            <use href="#fan" class="fan" x="280" y="40" width="74" height="74" />
+            <use href="#fan" class="fan" x="280" y="124" width="74" height="74" />
+            <use href="#fan" class="fan" x="280" y="208" width="74" height="74" />
+
+            <!-- Cache alimentation -->
+            <rect x="34" y="398" width="332" height="98" fill="#101217" />
+            <rect x="34" y="398" width="332" height="1.5" fill="#7fa3ff" opacity=".55" class="glow" />
+            <rect x="230" y="420" width="118" height="56" rx="4" fill="url(#perf)" />
+            <text x="58" y="458" font-family="Inter Tight, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="3" fill="#1d2128">N3</text>
 
             <!-- Câbles -->
-            <path d="M316 120 C340 140 340 200 316 210" fill="none" stroke="#1a1f2e" stroke-width="6" stroke-linecap="round" />
-            <path d="M150 264 C150 300 170 320 200 330" fill="none" stroke="#1a1f2e" stroke-width="6" stroke-linecap="round" />
+            <path d="M256 190 C270 190 270 230 266 256" fill="none" stroke="#14171d" stroke-width="6" stroke-linecap="round" />
+            <path d="M120 342 C120 370 140 390 150 398" fill="none" stroke="#14171d" stroke-width="6" stroke-linecap="round" />
 
             <!-- Vitre -->
-            <rect x="30" y="20" width="300" height="420" rx="12" fill="url(#glass)" />
-            <path class="glass-shine" d="M60 20 L120 20 L40 440 L30 440 L30 160 Z" fill="#fff" opacity=".04" />
+            <rect x="34" y="24" width="332" height="472" rx="10" fill="url(#glassGrad)" />
+            <path class="glass-reflect" d="M90 24 L150 24 L70 496 L34 496 L34 240 Z" fill="#fff" opacity=".035" />
           </svg>
-
-          <div class="chip chip--1"><span class="chip__dot"></span> Temp. CPU <strong>54°C</strong></div>
-          <div class="chip chip--2"><span class="chip__dot chip__dot--violet"></span> <strong id="fpsChip">240</strong> FPS</div>
-          <div class="chip chip--3"><span class="chip__dot chip__dot--pink"></span> Silencieux <strong>28 dB</strong></div>
+          <div class="spec-tag spec-tag--1"><span>Température CPU en charge</span><strong>62 °C</strong></div>
+          <div class="spec-tag spec-tag--2"><span>Niveau sonore</span><strong>29 dB</strong></div>
+          <div class="spec-tag spec-tag--3"><span>Test de stabilité</span><strong>48 h validées</strong></div>
         </div>
       </div>
 
-      <a href="#services" class="scroll-hint" aria-label="Descendre vers les services">
-        <span></span>
-      </a>
+      <div class="hero__bar">
+        <div class="container figures">
+          <div class="figure"><strong data-count="24" data-suffix=" h">24 h</strong><span>pour recevoir votre devis personnalisé</span></div>
+          <div class="figure"><strong data-count="48" data-suffix=" h">48 h</strong><span>de tests de charge sur chaque machine</span></div>
+          <div class="figure"><strong data-count="2" data-suffix=" ans">2 ans</strong><span>de garantie sur les pièces et le montage</span></div>
+          <div class="figure"><strong data-count="100" data-suffix=" %">100 %</strong><span>assemblé et vérifié à la main</span></div>
+        </div>
+      </div>
     </section>
 
-    <!-- Bandeau défilant -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <span>Processeurs</span><i>✦</i><span>Cartes graphiques</span><i>✦</i><span>Watercooling custom</span><i>✦</i>
-        <span>SSD NVMe</span><i>✦</i><span>RGB synchronisé</span><i>✦</i><span>Câble management</span><i>✦</i>
-        <span>Overclocking maîtrisé</span><i>✦</i><span>Silence</span><i>✦</i>
-        <span>Processeurs</span><i>✦</i><span>Cartes graphiques</span><i>✦</i><span>Watercooling custom</span><i>✦</i>
-        <span>SSD NVMe</span><i>✦</i><span>RGB synchronisé</span><i>✦</i><span>Câble management</span><i>✦</i>
-        <span>Overclocking maîtrisé</span><i>✦</i><span>Silence</span><i>✦</i>
-      </div>
-    </div>
-
-    <!-- SERVICES -->
-    <section class="section" id="services">
+    <!-- Services -->
+    <section class="section">
       <div class="container">
-        <header class="section__head reveal">
-          <p class="eyebrow"><span class="dot"></span> Nos services</p>
-          <h2>Tout ce qu'il faut pour une machine <span class="grad">sans compromis</span></h2>
-          <p>Du premier conseil à la mise en route, on s'occupe de chaque détail.</p>
-        </header>
-
-        <div class="services">
-          <article class="card tilt reveal">
-            <div class="card__icon">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
-            </div>
+        <div class="head head--split">
+          <div class="head reveal" style="margin:0">
+            <p class="label">Nos services</p>
+            <h2>Un accompagnement complet, du choix des pièces au premier démarrage.</h2>
+          </div>
+          <a href="services.html" class="btn btn--outline reveal">Tous les services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="grid-4">
+          <a href="services.html#montage" class="card reveal">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></span>
             <h3>Montage sur mesure</h3>
-            <p>Une configuration construite autour de vos usages et de votre budget, assemblée à la main avec un câble management impeccable.</p>
-          </article>
-          <article class="card tilt reveal">
-            <div class="card__icon">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-            </div>
-            <h3>Upgrade & évolution</h3>
-            <p>Nouvelle carte graphique, plus de RAM, un SSD plus rapide : on fait évoluer votre PC actuel sans tout racheter.</p>
-          </article>
-          <article class="card tilt reveal">
-            <div class="card__icon">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>
-            </div>
-            <h3>Diagnostic & réparation</h3>
-            <p>Écran noir, surchauffe, plantages aléatoires ? On identifie la panne et on vous propose la solution la plus juste.</p>
-          </article>
-          <article class="card tilt reveal">
-            <div class="card__icon">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7s6 6.4 6 11a6 6 0 0 1-12 0c0-4.6 6-11 6-11z"/></svg>
-            </div>
-            <h3>Watercooling custom</h3>
-            <p>Boucles personnalisées, tubes rigides, liquides colorés : des températures basses et un rendu vitrine.</p>
-          </article>
-          <article class="card tilt reveal">
-            <div class="card__icon">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg>
-            </div>
-            <h3>Optimisation & OS</h3>
-            <p>Installation du système, pilotes à jour, BIOS réglé, profils mémoire activés : votre PC est prêt à jouer dès la livraison.</p>
-          </article>
-          <article class="card tilt reveal">
-            <div class="card__icon">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            </div>
-            <h3>Conseil personnalisé</h3>
-            <p>Vous avez déjà vos pièces ? On valide la compatibilité, l'alimentation et le refroidissement avant l'achat.</p>
-          </article>
+            <p>Une configuration pensée pour vos usages, assemblée avec un câble management soigné.</p>
+            <span class="link-arrow">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="services.html#upgrade" class="card reveal">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V8M6.5 13.5 12 8l5.5 5.5"/><path d="M5 4h14"/></svg></span>
+            <h3>Upgrade et évolution</h3>
+            <p>Carte graphique, mémoire, stockage : faites évoluer votre PC sans tout remplacer.</p>
+            <span class="link-arrow">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="services.html#diagnostic" class="card reveal">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3.5 17.5a2.1 2.1 0 0 0 3 3l5.8-5.8a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></span>
+            <h3>Diagnostic et réparation</h3>
+            <p>Écran noir, surchauffe, plantages : nous trouvons la cause et la solution adaptée.</p>
+            <span class="link-arrow">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="services.html#watercooling" class="card reveal">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.3 6 10.8a6 6 0 0 1-12 0C6 9.3 12 3 12 3z"/></svg></span>
+            <h3>Watercooling</h3>
+            <p>Du kit AIO à la boucle custom, pour des températures basses et un rendu soigné.</p>
+            <span class="link-arrow">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- CONFIGURATIONS -->
-    <section class="section section--alt" id="configs">
+    <!-- Gammes -->
+    <section class="section section--white">
       <div class="container">
-        <header class="section__head reveal">
-          <p class="eyebrow"><span class="dot"></span> Configurations</p>
-          <h2>Trois bases solides, <span class="grad">100 % personnalisables</span></h2>
-          <p>Chaque configuration est ajustée à vos besoins. Les prix sont indicatifs et évoluent avec le marché des composants.</p>
-        </header>
-
-        <div class="pricing">
+        <div class="head head--center reveal">
+          <p class="label">Nos gammes</p>
+          <h2>Trois bases éprouvées, entièrement personnalisables.</h2>
+          <p>Chaque gamme sert de point de départ : nous ajustons chaque composant à vos besoins réels.</p>
+        </div>
+        <div class="grid-3 plans">
           <article class="plan reveal">
-            <h3 class="plan__name">Essentiel</h3>
-            <p class="plan__desc">Gaming 1080p fluide et polyvalence au quotidien.</p>
-            <p class="plan__price"><small>dès</small> <span data-count="899">0</span> €</p>
-            <ul class="plan__list">
-              <li>Processeur 6 cœurs récent</li>
-              <li>Carte graphique 8 Go</li>
-              <li>16 Go de RAM DDR5</li>
-              <li>SSD NVMe 1 To</li>
-              <li>Alimentation certifiée 80+ Bronze</li>
-            </ul>
-            <a href="#contact" class="btn btn--ghost btn--block" data-plan="Essentiel">Choisir Essentiel</a>
+            <div class="plan__top">
+              <span class="plan__tag">Polyvalent</span>
+              <h3>Essentiel</h3>
+              <p class="plan__for">Jeu en 1080p, bureautique et multimédia au quotidien.</p>
+              <p class="plan__price"><small>à partir de</small><strong>899 €</strong></p>
+            </div>
+            <div class="plan__body">
+              <ul class="specs">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Processeur <b>6 cœurs</b> récent</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Carte graphique <b>8 Go</b></span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>16 Go</b> de mémoire DDR5</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>SSD NVMe <b>1 To</b></span></li>
+              </ul>
+              <a href="configurations.html#essentiel" class="btn btn--outline btn--block">Découvrir la gamme <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
           </article>
-
           <article class="plan plan--featured reveal">
-            <span class="plan__badge">Le plus populaire</span>
-            <h3 class="plan__name">Performance</h3>
-            <p class="plan__desc">1440p à haut taux de rafraîchissement, streaming inclus.</p>
-            <p class="plan__price"><small>dès</small> <span data-count="1499">0</span> €</p>
-            <ul class="plan__list">
-              <li>Processeur 8 cœurs haute fréquence</li>
-              <li>Carte graphique 12–16 Go</li>
-              <li>32 Go de RAM DDR5</li>
-              <li>SSD NVMe Gen4 2 To</li>
-              <li>Watercooling AIO 240 mm</li>
-              <li>Alimentation 80+ Gold modulaire</li>
-            </ul>
-            <a href="#contact" class="btn btn--primary btn--block" data-plan="Performance">Choisir Performance</a>
+            <div class="plan__top">
+              <span class="plan__tag">Le plus demandé</span>
+              <h3>Performance</h3>
+              <p class="plan__for">Jeu en 1440p à haute fréquence et streaming en simultané.</p>
+              <p class="plan__price"><small>à partir de</small><strong>1 499 €</strong></p>
+            </div>
+            <div class="plan__body">
+              <ul class="specs">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Processeur <b>8 cœurs</b> haute fréquence</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Carte graphique <b>12 à 16 Go</b></span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>32 Go</b> de mémoire DDR5</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>SSD NVMe Gen4 <b>2 To</b></span></li>
+              </ul>
+              <a href="configurations.html#performance" class="btn btn--primary btn--block">Découvrir la gamme <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
           </article>
-
           <article class="plan reveal">
-            <h3 class="plan__name">Ultime</h3>
-            <p class="plan__desc">4K, création 3D, montage vidéo : aucune limite.</p>
-            <p class="plan__price"><small>dès</small> <span data-count="2799">0</span> €</p>
-            <ul class="plan__list">
-              <li>Processeur 12 cœurs et plus</li>
-              <li>Carte graphique haut de gamme 16–24 Go</li>
-              <li>64 Go de RAM DDR5</li>
-              <li>SSD NVMe Gen4/Gen5 4 To</li>
-              <li>Watercooling AIO 360 mm ou custom</li>
-              <li>Alimentation 80+ Platinum</li>
-            </ul>
-            <a href="#contact" class="btn btn--ghost btn--block" data-plan="Ultime">Choisir Ultime</a>
+            <div class="plan__top">
+              <span class="plan__tag">Sans compromis</span>
+              <h3>Ultime</h3>
+              <p class="plan__for">Jeu en 4K, rendu 3D, montage vidéo et IA locale.</p>
+              <p class="plan__price"><small>à partir de</small><strong>2 799 €</strong></p>
+            </div>
+            <div class="plan__body">
+              <ul class="specs">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Processeur <b>12 cœurs</b> et plus</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Carte graphique <b>16 à 24 Go</b></span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>64 Go</b> de mémoire DDR5</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>SSD NVMe <b>4 To</b></span></li>
+              </ul>
+              <a href="configurations.html#ultime" class="btn btn--outline btn--block">Découvrir la gamme <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
           </article>
         </div>
+        <p class="note reveal">Prix indicatifs TTC, montage, tests et installation du système inclus. Ils évoluent avec le marché des composants.</p>
       </div>
     </section>
 
-    <!-- CONFIGURATEUR -->
-    <section class="section" id="configurateur">
-      <div class="container">
-        <header class="section__head reveal">
-          <p class="eyebrow"><span class="dot"></span> Configurateur express</p>
-          <h2>Trouvez votre machine <span class="grad">en 10 secondes</span></h2>
-          <p>Indiquez votre usage et votre budget, on vous propose une base de configuration.</p>
-        </header>
-
-        <div class="configurator reveal">
-          <div class="configurator__form">
-            <fieldset>
-              <legend>1. Votre usage principal</legend>
-              <div class="usage" role="radiogroup">
-                <label class="usage__opt"><input type="radio" name="usage" value="esport" checked /><span>🎮 Gaming compétitif</span></label>
-                <label class="usage__opt"><input type="radio" name="usage" value="aaa" /><span>🕹️ Gaming AAA / 4K</span></label>
-                <label class="usage__opt"><input type="radio" name="usage" value="stream" /><span>📡 Streaming</span></label>
-                <label class="usage__opt"><input type="radio" name="usage" value="crea" /><span>🎬 Création / montage</span></label>
-              </div>
-            </fieldset>
-
-            <fieldset>
-              <legend>2. Votre budget</legend>
-              <div class="budget">
-                <input type="range" id="budget" min="700" max="4000" step="50" value="1500" aria-label="Budget en euros" />
-                <output id="budgetOut" for="budget">1 500 €</output>
-              </div>
-              <div class="budget__scale"><span>700 €</span><span>4 000 €</span></div>
-            </fieldset>
-          </div>
-
-          <div class="configurator__result" id="result" aria-live="polite">
-            <div class="result__head">
-              <span class="result__tier" id="resTier">Performance</span>
-              <span class="result__price" id="resPrice">≈ 1 500 €</span>
-            </div>
-            <ul class="result__specs" id="resSpecs"></ul>
-            <div class="result__bars">
-              <div class="bar"><span>Jeu</span><div class="bar__track"><i id="barGame"></i></div></div>
-              <div class="bar"><span>Création</span><div class="bar__track"><i id="barCrea"></i></div></div>
-              <div class="bar"><span>Évolutivité</span><div class="bar__track"><i id="barEvo"></i></div></div>
-            </div>
-            <a href="#contact" class="btn btn--primary btn--block" id="resCta">Demander un devis pour cette config</a>
-          </div>
+    <!-- Pourquoi nous -->
+    <section class="section section--dark">
+      <div class="container split">
+        <div class="split__sticky reveal">
+          <p class="label">Pourquoi N3 Montage</p>
+          <h2>Le soin d'un artisan, la rigueur d'un professionnel.</h2>
+          <p>Un PC monté soi-même ou acheté en grande surface fait souvent l'impasse sur les détails. Chez nous, chaque étape est contrôlée et documentée.</p>
+          <a href="a-propos.html" class="link-arrow" style="color:#7fa3ff">Notre méthode de travail <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="feature-list reveal">
+          <div class="feature"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.3-4.3"/></svg></span><h3>Conseil honnête</h3><p>Nous recommandons ce dont vous avez besoin, pas le composant le plus cher.</p></div>
+          <div class="feature"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v4M11 3v4M5 7h8v4a4 4 0 0 1-8 0zM9 15v2a4 4 0 0 0 4 4h2a4 4 0 0 0 4-4V5"/></svg></span><h3>Montage soigné</h3><p>Câble management, flux d'air optimisé et BIOS configuré correctement.</p></div>
+          <div class="feature"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/><path d="M12 9v7"/></svg></span><h3>Tests poussés</h3><p>48 h de tests de charge, de températures et de stabilité mémoire.</p></div>
+          <div class="feature"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg></span><h3>Suivi après-vente</h3><p>Un interlocuteur unique pour toute question ou démarche de garantie.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- PROCESS -->
-    <section class="section section--alt" id="process">
+    <!-- Méthode -->
+    <section class="section">
       <div class="container">
-        <header class="section__head reveal">
-          <p class="eyebrow"><span class="dot"></span> Notre méthode</p>
-          <h2>De l'idée au premier démarrage, <span class="grad">en 4 étapes</span></h2>
-        </header>
-
-        <ol class="timeline" id="timeline">
-          <span class="timeline__line" aria-hidden="true"><i id="timelineFill"></i></span>
-          <li class="step reveal">
-            <span class="step__num">01</span>
-            <h3>Échange & besoin</h3>
-            <p>On discute de vos jeux, logiciels, budget et envies esthétiques. Devis détaillé sous 24 h.</p>
-          </li>
-          <li class="step reveal">
-            <span class="step__num">02</span>
-            <h3>Sélection des pièces</h3>
-            <p>Composants choisis pour leur fiabilité et leur rapport performance/prix, compatibilité vérifiée.</p>
-          </li>
-          <li class="step reveal">
-            <span class="step__num">03</span>
-            <h3>Assemblage & tests</h3>
-            <p>Montage minutieux, câble management, mise à jour du BIOS et tests de stabilité et de températures.</p>
-          </li>
-          <li class="step reveal">
-            <span class="step__num">04</span>
-            <h3>Livraison & suivi</h3>
-            <p>Remise en main propre ou expédition sécurisée, avec un suivi et une assistance après-vente.</p>
-          </li>
+        <div class="head reveal">
+          <p class="label">Comment ça marche</p>
+          <h2>Votre PC en quatre étapes simples.</h2>
+        </div>
+        <ol class="steps">
+          <li class="step" style="--i:0"><span class="step__num">01</span><h3>Échange</h3><p>Vous nous décrivez vos usages, vos logiciels, votre budget et vos envies esthétiques.</p></li>
+          <li class="step" style="--i:1"><span class="step__num">02</span><h3>Devis détaillé</h3><p>Sous 24 h, vous recevez une configuration chiffrée et justifiée, pièce par pièce.</p></li>
+          <li class="step" style="--i:2"><span class="step__num">03</span><h3>Assemblage et tests</h3><p>Montage, mise à jour du BIOS, installation du système puis 48 h de tests.</p></li>
+          <li class="step" style="--i:3"><span class="step__num">04</span><h3>Livraison</h3><p>Remise en main propre ou envoi assuré, avec un rapport de tests complet.</p></li>
         </ol>
       </div>
     </section>
 
-    <!-- AVIS -->
-    <section class="section" id="avis">
+    <!-- Avis -->
+    <!-- À REMPLACER : avis d'exemple. Mettez ici de vrais retours clients avant la mise en ligne. -->
+    <section class="section section--white">
       <div class="container">
-        <header class="section__head reveal">
-          <p class="eyebrow"><span class="dot"></span> Avis clients</p>
-          <h2>Ils ont franchi le pas, <span class="grad">ils en parlent</span></h2>
-        </header>
-
-        <!-- À REMPLACER : avis d'exemple, mettez ici de vrais retours clients. -->
-        <div class="slider reveal" id="slider">
-          <div class="slider__track" id="sliderTrack">
-            <figure class="review">
-              <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
-              <blockquote>« Montage ultra propre, aucun câble qui dépasse. Le PC tourne à fond sur tous mes jeux et reste silencieux. Je recommande à 100 %. »</blockquote>
-              <figcaption><span class="avatar">T</span><div><strong>Thomas</strong><small>Config Performance</small></div></figcaption>
-            </figure>
-            <figure class="review">
-              <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
-              <blockquote>« Super conseils pour mon PC de montage vidéo. Mes rendus vont deux fois plus vite qu'avant, et le suivi après la livraison est top. »</blockquote>
-              <figcaption><span class="avatar">S</span><div><strong>Sarah</strong><small>Config Ultime</small></div></figcaption>
-            </figure>
-            <figure class="review">
-              <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
-              <blockquote>« J'avais un budget serré, ils ont trouvé la meilleure config possible. Livré prêt à jouer avec tous les pilotes installés. »</blockquote>
-              <figcaption><span class="avatar">K</span><div><strong>Kevin</strong><small>Config Essentiel</small></div></figcaption>
-            </figure>
-            <figure class="review">
-              <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
-              <blockquote>« Upgrade de ma carte graphique et de mon refroidissement : températures en baisse de 15 °C. Travail sérieux et rapide. »</blockquote>
-              <figcaption><span class="avatar">L</span><div><strong>Léa</strong><small>Upgrade</small></div></figcaption>
-            </figure>
-          </div>
-          <div class="slider__controls">
-            <button class="slider__btn" id="prevBtn" aria-label="Avis précédent">‹</button>
-            <div class="slider__dots" id="sliderDots"></div>
-            <button class="slider__btn" id="nextBtn" aria-label="Avis suivant">›</button>
-          </div>
+        <div class="head head--center reveal">
+          <p class="label">Avis clients</p>
+          <h2>Ils nous ont confié leur machine.</h2>
+        </div>
+        <div class="grid-3">
+          <figure class="review reveal">
+            <div class="stars" aria-label="Note : 5 sur 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div>
+            <blockquote>« Montage d'une grande propreté, aucun câble apparent. Le PC est silencieux même en jeu et le rapport de tests fourni est rassurant. »</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">T</span><div><strong>Thomas</strong><small>Configuration Performance</small></div></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" aria-label="Note : 5 sur 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div>
+            <blockquote>« De vrais conseils pour mon poste de montage vidéo, sans chercher à me vendre plus que nécessaire. Mes rendus sont deux fois plus rapides. »</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">S</span><div><strong>Sarah</strong><small>Configuration Ultime</small></div></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" aria-label="Note : 5 sur 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div>
+            <blockquote>« Budget serré, mais une configuration parfaitement équilibrée. Livré prêt à l'emploi, pilotes et mises à jour déjà installés. »</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">K</span><div><strong>Kevin</strong><small>Configuration Essentiel</small></div></figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="section section--alt" id="faq">
-      <div class="container container--narrow">
-        <header class="section__head reveal">
-          <p class="eyebrow"><span class="dot"></span> FAQ</p>
-          <h2>Vos questions, <span class="grad">nos réponses</span></h2>
-        </header>
-
-        <div class="faq">
-          <details class="faq__item reveal">
-            <summary>Combien de temps faut-il pour monter mon PC ?</summary>
-            <p>Comptez en général 3 à 7 jours après réception des composants : assemblage, mises à jour et 48 h de tests de stabilité inclus.</p>
-          </details>
-          <details class="faq__item reveal">
-            <summary>Puis-je fournir mes propres composants ?</summary>
-            <p>Oui. On vérifie d'abord leur compatibilité, puis on facture uniquement le montage, l'installation et les tests.</p>
-          </details>
-          <details class="faq__item reveal">
-            <summary>Quelle garantie sur ma machine ?</summary>
-            <p>Les composants neufs conservent leur garantie constructeur et le montage est garanti. En cas de souci, on s'occupe des démarches pour vous.</p>
-          </details>
-          <details class="faq__item reveal">
-            <summary>Livrez-vous partout en France ?</summary>
-            <p>Oui, avec un emballage renforcé et une expédition assurée. Le retrait en main propre est aussi possible.</p>
-          </details>
-          <details class="faq__item reveal">
-            <summary>Le système d'exploitation est-il installé ?</summary>
-            <p>Oui, si vous le souhaitez : système installé, pilotes à jour, BIOS configuré et logiciels de votre choix prêts à l'emploi.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section" id="contact">
+    <section class="section section--tight">
       <div class="container">
-        <div class="contact reveal">
-          <div class="contact__info">
-            <p class="eyebrow"><span class="dot"></span> Contact</p>
-            <h2>Parlons de votre <span class="grad">futur PC</span></h2>
-            <p>Décrivez votre projet, on vous répond sous 24 h avec un devis gratuit et sans engagement.</p>
-            <ul class="contact__list">
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="m4 6 8 7 8-7"/></svg>
-                <a href="mailto:contact@n3montage.fr" id="contactEmail">contact@n3montage.fr</a>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-                <span>Du lundi au samedi, 10 h – 19 h</span>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
-                <span>Livraison partout en France</span>
-              </li>
-            </ul>
+        <div class="cta reveal">
+          <div>
+            <h2>Un projet de PC en tête ?</h2>
+            <p>Parlez-nous de vos usages : nous vous répondons sous 24 h avec une proposition détaillée, gratuite et sans engagement.</p>
           </div>
-
-          <form class="form" id="contactForm" novalidate>
-            <div class="form__row">
-              <div class="field">
-                <input type="text" id="name" name="name" placeholder=" " required autocomplete="name" />
-                <label for="name">Nom</label>
-              </div>
-              <div class="field">
-                <input type="email" id="email" name="email" placeholder=" " required autocomplete="email" />
-                <label for="email">E-mail</label>
-              </div>
-            </div>
-            <div class="form__row">
-              <div class="field">
-                <select id="project" name="project" required>
-                  <option value="Montage sur mesure">Montage sur mesure</option>
-                  <option value="Config Essentiel">Config Essentiel</option>
-                  <option value="Config Performance">Config Performance</option>
-                  <option value="Config Ultime">Config Ultime</option>
-                  <option value="Upgrade">Upgrade</option>
-                  <option value="Réparation">Diagnostic / réparation</option>
-                </select>
-                <label for="project" class="label--fixed">Projet</label>
-              </div>
-              <div class="field">
-                <input type="text" id="budgetField" name="budget" placeholder=" " />
-                <label for="budgetField">Budget (optionnel)</label>
-              </div>
-            </div>
-            <div class="field">
-              <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
-              <label for="message">Votre projet en quelques mots</label>
-            </div>
-            <button type="submit" class="btn btn--primary btn--block magnetic">
-              Envoyer ma demande
-              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4z M22 2 11 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-            </button>
-            <p class="form__note" id="formNote" role="status"></p>
-          </form>
+          <div class="cta__actions">
+            <a href="contact.html" class="btn btn--primary">Demander un devis gratuit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="configurations.html" class="btn btn--outline-dark">Voir les configurations</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer__inner">
-      <a href="#accueil" class="logo">
-        <span class="logo__mark">N3</span>
-        <span class="logo__text">Montage</span>
-      </a>
-      <p>© <span id="year"></span> N3 Montage — PC sur mesure, montés avec passion.</p>
-      <nav class="footer__links" aria-label="Liens du pied de page">
-        <a href="#services">Services</a>
-        <a href="#configs">Configurations</a>
-        <a href="#contact">Contact</a>
-      </nav>
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__about">
+          <a href="index.html" class="logo" aria-label="N3 Montage, retour à l'accueil"><span class="logo__mark">N3</span><span class="logo__text">N3 Montage<small>PC sur mesure</small></span></a>
+          <p>Conception et assemblage de PC sur mesure pour le jeu, le streaming et la création. Chaque machine est montée à la main, testée et garantie.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="configurations.html">Configurations</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#montage">Montage sur mesure</a></li>
+            <li><a href="services.html#upgrade">Upgrade</a></li>
+            <li><a href="services.html#diagnostic">Diagnostic et réparation</a></li>
+            <li><a href="services.html#watercooling">Watercooling</a></li>
+            <li><a href="services.html#entretien">Nettoyage et entretien</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:contact@n3montage.fr" data-email>contact@n3montage.fr</a></li>
+            <li>Du lundi au samedi, 10 h – 19 h</li>
+            <li>Livraison partout en France</li>
+            <li><a href="contact.html" class="link-arrow">Demander un devis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> N3 Montage. Tous droits réservés.</p>
+        <nav aria-label="Liens légaux">
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="mentions-legales.html#donnees">Confidentialité</a>
+        </nav>
+      </div>
     </div>
   </footer>
 
-  <a href="#accueil" class="to-top" id="toTop" aria-label="Retour en haut">
-    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </a>
+  <a href="#" class="to-top" aria-label="Retour en haut de page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></a>
 
-  <script src="script.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

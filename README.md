@@ -1,6 +1,19 @@
 # N3 Montage — site vitrine
 
-Site one-page pour une activité de montage de PC sur mesure. HTML, CSS et JavaScript statiques, sans dépendance ni étape de build.
+Site multi-pages pour une activité de montage de PC sur mesure. HTML, CSS et JavaScript statiques, sans dépendance ni étape de build.
+
+## Pages
+
+| Fichier | Contenu |
+| --- | --- |
+| `index.html` | Accueil : présentation, engagements, services, gammes, méthode, avis |
+| `services.html` | Détail des 6 services avec tarifs indicatifs |
+| `configurations.html` | Gammes Essentiel / Performance / Ultime, comparatif, configurateur |
+| `a-propos.html` | Histoire, valeurs, méthode de travail, engagements |
+| `contact.html` | Formulaire de devis, coordonnées, FAQ |
+| `mentions-legales.html` | Mentions légales et confidentialité (à compléter) |
+
+Styles communs : `assets/css/style.css`. Scripts communs : `assets/js/main.js`.
 
 ## Lancer le site
 
@@ -12,15 +25,14 @@ python3 -m http.server 8000
 
 Hébergement possible tel quel sur GitHub Pages, Netlify, Vercel, etc.
 
-## Fichiers
-
-- `index.html` — contenu des sections (hero, services, configurations, configurateur, méthode, avis, FAQ, contact)
-- `styles.css` — thème sombre néon, animations et responsive
-- `script.js` — animations (particules, texte tapé, compteurs, apparitions au scroll, tilt 3D), configurateur, slider d'avis, formulaire
-
 ## À personnaliser avant la mise en ligne
 
-- **E-mail de contact** : constante `CONTACT_EMAIL` en haut de `script.js` (et le lien dans `index.html`).
-- **Avis clients** : les avis de la section `#avis` sont des exemples, remplacez-les par de vrais retours.
-- **Chiffres du hero** (PC montés, % de satisfaction) et **prix des configurations** : à ajuster à votre activité.
-- **Formulaire** : il ouvre la messagerie du visiteur (`mailto:`). Pour un envoi direct, branchez un service comme Formspree ou Netlify Forms.
+- **E-mail de contact** : constante `CONTACT_EMAIL` en haut de `assets/js/main.js` (elle remplace automatiquement l'adresse sur toutes les pages).
+- **Avis clients** (`index.html`) : ce sont des exemples, remplacez-les par de vrais retours.
+- **Histoire de l'entreprise** (`a-propos.html`) : texte générique à adapter.
+- **Prix** des gammes et des services, **délais** et **garantie** : à ajuster à votre offre réelle.
+- **Mentions légales** (`mentions-legales.html`) : complétez chaque élément surligné entre crochets (SIRET, adresse, hébergeur…). Elles sont obligatoires pour un site professionnel en France.
+- **Formulaire** : il ouvre la messagerie du visiteur (`mailto:`). Pour recevoir les demandes directement, branchez un service comme Formspree ou Netlify Forms.
+- **Photos** : des photos de vos propres montages renforceront beaucoup la crédibilité du site.
+
+L'en-tête et le pied de page sont identiques sur chaque page : pensez à reporter une modification dans les six fichiers.
